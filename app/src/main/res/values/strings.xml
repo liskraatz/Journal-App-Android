@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FinalProject</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="longsignup">Don\'t have an account? Sign Up</string>
+    <string name="longlogin">Already have an account? Log In</string>
+    <string name="login">Log In</string>
+    <string name="logout">Log Out</string>
+    <string name="title">Journal App</string>
+    <string name="home">My Entries</string>
+    <string name="signup">Sign Up</string>
+    <string name="description">Create private journal entries on your phone, secured by a login.</string>
+    <string name="newEntry">New Entry</string>
+    <string name="entryTitle">Title</string>
+    <string name="date">Date</string>
+    <string name="text">Entry</string>
+    <string name="save">Save</string>
+    <string name="discard">Discard</string>
+    <string name="back">Back</string>
+    <string name="delete">Delete</string>
+
+</resources>
