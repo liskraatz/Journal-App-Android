@@ -89,27 +89,27 @@
         app:layout_constraintVertical_bias="0.493" />
 
     <Button
-        android:id="@+id/signupButton"
-        android:onClick="signUp"
-        android:text="@string/signup"
+        android:id="@+id/SignupButton"
         android:layout_width="wrap_content"
         android:layout_height="40dp"
-        android:fontFamily="@font/indieflowerregular"
         android:backgroundTint="@color/beige"
-        android:paddingVertical="1dp"
+        android:fontFamily="@font/indieflowerregular"
+        android:onClick="signUp"
         android:paddingHorizontal="1dp"
+        android:paddingVertical="1dp"
+        android:text="@string/signup"
         android:textColor="@color/blue"
         android:textSize="18sp"
-        app:cornerRadius="40dp"
-        app:strokeColor="@color/blue"
-        app:strokeWidth="1dp"
         android:textStyle="bold"
+        app:cornerRadius="40dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.694"
+        app:strokeColor="@color/blue"
+        app:strokeWidth="1dp" />
 
     <TextView
         android:id="@+id/loginlink"
@@ -129,8 +129,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.89" />
-
-
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
