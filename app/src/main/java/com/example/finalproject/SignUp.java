@@ -39,7 +39,7 @@ public class SignUp extends AppCompatActivity {
 
         username = findViewById(R.id.username);
         password = findViewById(R.id.password);
-        signup = findViewById(R.id.signupButton);
+        signup = findViewById(R.id.SignupButton);
         login = findViewById(R.id.loginlink);
         pref = PreferenceManager.getDefaultSharedPreferences(this);
 
