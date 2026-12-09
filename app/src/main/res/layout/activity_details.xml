@@ -14,7 +14,7 @@
         android:background="@drawable/bg"
         android:gravity="center"
         android:paddingBottom="850sp"
-        android:paddingRight="200sp"
+        android:paddingRight="220sp"
         android:textStyle="bold"
         android:text=""
         android:textColor="@color/blue"
@@ -22,10 +22,9 @@
         android:fontFamily="@font/indieflowerregular"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.161" />
+        app:layout_constraintVertical_bias="0.156" />
 
     <TextView
         android:id="@+id/date"
@@ -34,31 +33,32 @@
         android:ems="10"
         android:fontFamily="@font/indieflowerregular"
         android:text=""
-        android:textSize="25sp"
         android:textColor="@color/blue"
+        android:textSize="25sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.455"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.177" />
+        app:layout_constraintVertical_bias="0.169" />
 
     <TextView
         android:id="@+id/entryText"
-        android:layout_width="334dp"
-        android:layout_height="425dp"
+        android:layout_width="335dp"
+        android:layout_height="457dp"
         android:ems="10"
+        android:fontFamily="@font/manjariregular"
         android:gravity="start|top"
         android:text=""
-        android:fontFamily="@font/manjariregular"
         android:textColor="@color/blue"
+        android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.467"
+        app:layout_constraintHorizontal_bias="0.513"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.616" />
+        app:layout_constraintVertical_bias="0.507" />
 
     <Button
         android:id="@+id/back"

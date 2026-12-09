@@ -39,28 +39,29 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.455"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.177" />
+        app:layout_constraintVertical_bias="0.169" />
+
 
     <EditText
         android:id="@+id/entryText"
-        android:layout_width="334dp"
-        android:layout_height="425dp"
+        android:layout_width="335dp"
+        android:layout_height="459dp"
         android:ems="10"
-        android:gravity="start|top"
-        android:inputType="textMultiLine"
-        android:textSize="20sp"
-        android:hint="Dear Diary..."
         android:fontFamily="@font/manjariregular"
+        android:gravity="start|top"
+        android:hint="Dear Diary..."
+        android:inputType="textMultiLine"
         android:textColor="@color/blue"
+        android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.467"
+        app:layout_constraintHorizontal_bias="0.513"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.616" />
+        app:layout_constraintVertical_bias="0.507" />
 
     <Button
         android:id="@+id/discard"
