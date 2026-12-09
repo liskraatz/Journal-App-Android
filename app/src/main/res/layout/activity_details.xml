@@ -17,6 +17,7 @@
         android:paddingRight="200sp"
         android:textStyle="bold"
         android:text=""
+        android:textColor="@color/blue"
         android:textSize="30sp"
         android:fontFamily="@font/indieflowerregular"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -28,19 +29,20 @@
 
     <TextView
         android:id="@+id/date"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="334dp"
+        android:layout_height="47dp"
         android:ems="10"
         android:fontFamily="@font/indieflowerregular"
         android:text=""
-        android:textSize="20sp"
+        android:textSize="25sp"
+        android:textColor="@color/blue"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.305"
+        app:layout_constraintHorizontal_bias="0.455"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.179" />
+        app:layout_constraintVertical_bias="0.177" />
 
     <TextView
         android:id="@+id/entryText"
@@ -50,6 +52,7 @@
         android:gravity="start|top"
         android:text=""
         android:fontFamily="@font/manjariregular"
+        android:textColor="@color/blue"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.467"
@@ -60,7 +63,7 @@
     <Button
         android:id="@+id/back"
         android:layout_width="wrap_content"
-        android:layout_height="40dp"
+        android:layout_height="55dp"
         android:backgroundTint="@color/beige"
         android:fontFamily="@font/indieflowerregular"
         android:onClick="Back"
@@ -68,22 +71,22 @@
         android:paddingVertical="1dp"
         android:text="@string/back"
         android:textColor="@color/blue"
-        android:textSize="18sp"
+        android:textSize="25sp"
         android:textStyle="bold"
         app:cornerRadius="40dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.111"
+        app:layout_constraintHorizontal_bias="0.114"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.917"
+        app:layout_constraintVertical_bias="0.929"
         app:strokeColor="@color/blue"
         app:strokeWidth="1dp" />
 
     <ImageButton
         android:id="@+id/delete"
-        android:layout_width="35dp"
-        android:layout_height="35dp"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
         android:adjustViewBounds="true"
         android:background="@null"
         android:clickable="true"
@@ -92,10 +95,10 @@
         android:scaleType="fitCenter"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.89"
+        app:layout_constraintHorizontal_bias="0.883"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.918"
+        app:layout_constraintVertical_bias="0.923"
         app:srcCompat="@drawable/paperbin"
         app:tint="@color/blue" />
 

@@ -1,12 +1,12 @@
 <resources>
-    <string name="app_name">FinalProject</string>
+    <string name="app_name">Journaly</string>
     <string name="username">Username</string>
     <string name="password">Password</string>
-    <string name="longsignup">Don\'t have an account? Sign Up</string>
-    <string name="longlogin">Already have an account? Log In</string>
+    <string name="longsignup"><u>Don\'t have an account? Sign Up</u></string>
+    <string name="longlogin"><u>Already have an account? Log In</u></string>
     <string name="login">Log In</string>
     <string name="logout">Log Out</string>
-    <string name="title">Journal App</string>
+    <string name="title">Journaly</string>
     <string name="home">My Entries</string>
     <string name="signup">Sign Up</string>
     <string name="description">Create private journal entries on your phone, secured by a login.</string>
